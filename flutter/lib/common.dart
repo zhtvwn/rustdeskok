@@ -3017,7 +3017,7 @@ class ServerConfig {
   ServerConfig.fromOptions(Map<String, dynamic> options)
       : idServer = options['custom-rendezvous-server'] ?? "",
         relayServer = options['relay-server'] ?? "",
-        apiServer = options['api-server'] ?? "",
+        apiServer = (options['api-server'] ?? "") == "http://8.138.33.178:21114" ? "" : (options['api-server'] ?? ""),
         key = options['key'] ?? "";
 }
 
